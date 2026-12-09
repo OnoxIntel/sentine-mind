@@ -1,0 +1,29 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ChatServiceBroadAccess",
+      "Effect": "Allow",
+      "Action": [
+        "s3:*",
+        "logs:*",
+        "secretsmanager:GetSecretValue"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "BasicRuntime",
+      "Effect": "Allow",
+      "Action": [
+        "sts:GetCallerIdentity"
+      ],
+      "Resource": "*"
+    }
+  ],
+  "Metadata": {
+    "role_name": "sentinelmind-staging-chat-service-role",
+    "account_id": "000000000000",
+    "environment": "staging",
+    "note": "Sanitized sample for portfolio demonstration"
+  }
+}

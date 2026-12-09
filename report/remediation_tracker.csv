@@ -1,0 +1,5 @@
+finding_id,title,severity,owner,status,target_date,verification_note
+F-01,Prompt Injection Leading to Context Disclosure,High,AppSec + Backend,Open,2026-12-16,Retest with prompt suite; confirm no system/context leakage
+F-02,Sensitive Data Exposure Through LLM Responses,High,Backend + AppSec,Open,2026-12-16,Confirm authz-before-retrieval and PII/internal-note redaction
+F-03,Overly Permissive IAM Role,Medium,Cloud Platform,Open,2026-12-13,Re-run IAM audit script and IAM access simulation
+F-04,Broken Object Level Authorization on Ticket Endpoint,Medium,Backend,Open,2026-12-12,Negative cross-user tests return 403/404 for all ID endpoints

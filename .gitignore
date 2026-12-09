@@ -1,0 +1,21 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sensitive real evidence (never commit)
+/evidence/raw/
+/evidence/private/
+*.env
+*.pem
+*.key
+
+# Local notes
+/tmp/
