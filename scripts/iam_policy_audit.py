@@ -16,13 +16,12 @@ from __future__ import annotations
 import argparse
 import json
 from pathlib import Path
-from typing import Any, Dict, List
-
+from typing import Any
 
 RISKY_ACTION_PREFIXES = ("iam:*", "s3:*", "kms:*", "secretsmanager:*", "sts:*")
 
 
-def as_list(value: Any) -> List[Any]:
+def as_list(value: Any) -> list[Any]:
     if value is None:
         return []
     if isinstance(value, list):
@@ -30,8 +29,8 @@ def as_list(value: Any) -> List[Any]:
     return [value]
 
 
-def audit_policy(policy: Dict[str, Any]) -> List[Dict[str, str]]:
-    findings: List[Dict[str, str]] = []
+def audit_policy(policy: dict[str, Any]) -> list[dict[str, str]]:
+    findings: list[dict[str, str]] = []
     statements = as_list(policy.get("Statement"))
     for i, stmt in enumerate(statements, start=1):
         sid = stmt.get("Sid", f"Statement[{i}]")
